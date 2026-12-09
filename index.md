@@ -43,7 +43,7 @@ Ideally we'd want people to sign in using their UH accounts so that people actua
 
 If not though, we'll pivot and use accounts that are exclusive to the forums page, but for now, the idea is you sign in through UH.
 
-![Sign In](assets/images/signInPage.png)
+![Sign In](assets/images/signIn.png)
 *Landing Pack Mockup by Ethan Batin*
 
 ### **Open Forums Page**
@@ -54,7 +54,7 @@ Posts show the author, the topic of the post, how much likes a post has, it's ti
 This page should also have a create post button, but I forgot to add that.
 This example shows posts made by students but the school could also use the forums for announcements and such.
 
-![Open Forums](assets/images/forums.png)
+![Open Forums](assets/images/ForumPage.png)
 *Landing Pack Mockup by Ethan Batin*
 
 ### **Creating Post Page**
@@ -70,3 +70,56 @@ What viewing a post would look like
 
 ![View Post](assets/images/viewPost.png)
 *Landing Pack Mockup by Ethan Batin*
+
+## **Developer Guide** 
+
+To install and run the application perform the following:
+
+**Requirements**
+    
+ * npm
+ * git
+ * postgresql
+
+<hr/>
+
+1. **Create a postgres database**
+```
+createdb forums-db
+```
+2. **Clone the Repo**
+
+```
+git clone https://github.com/manoa-ics-forum/manoa-forums.git
+cd manoa-forums
+```
+
+3. **Create .env file**
+
+    * Copy the sample.env file and rename it to ```.env```.
+    * Change the ```DATABASE_URL``` to match your postgresql setup.
+
+4. **Install Dependencies**
+```
+npm install
+```
+
+5. **Run Database Migrations**
+```
+npx prisma migrate dev
+```
+
+6. **Generate Prisma client**
+```
+npx prisma generate
+```
+
+7. **Seed The Database**
+```
+npm run seed
+```
+
+8. **Start Development Server**
+```
+npm run dev
+```
