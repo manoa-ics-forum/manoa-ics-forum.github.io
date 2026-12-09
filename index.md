@@ -27,7 +27,7 @@ Manoa Forums is a web application where students at the University of Hawaii at 
 - [Tyler Gabriel Lasquero](https://github.com/tylergabriellasquero04)
 - [Raphael Rios](https://github.com/raffyrivers)
 
-## **Page Mockups**
+## **User Guide**
 
 ### **Landing Page**
 
@@ -50,10 +50,11 @@ If not though, we'll pivot and use accounts that are exclusive to the forums pag
 ### **Open Forums Page**
 
 This page is dedicated to showing all the posts which are sorted from most liked / most interacted with.
-There should be features to search for posts with keywords and to search by week, month or year.
+This page include features to search for posts with keywords.
 Posts show the author, the topic of the post, how much likes a post has, it's title and some of the contents, etc.
-This page should also have a create post button, but I forgot to add that.
+This page includes a create post button.
 This example shows posts made by students but the school could also use the forums for announcements and such.
+A user may vote on a post from this page.
 
 ![Open Forums](assets/images/ForumPage.png)
 *Landing Pack Mockup by Ethan Batin*
@@ -61,13 +62,15 @@ This example shows posts made by students but the school could also use the foru
 ### **Creating Post Page**
 
 This page is dedicated to creating a post before publishing one. Creating a post requires an account.
+Users can add image file attachments to their posts.
 
 ![Create Post](assets/images/createPost.png)
 *Landing Pack Mockup by Ethan Batin*
 
 ### **Viewing Post Page**
 
-What viewing a post would look like
+What viewing a post would look like. Users can also view comments on the post on this page.
+Users may reply to other comments and comment on the post from this page. Voting may also be done on this page.
 
 ![View Post](assets/images/viewPost.png)
 *Landing Pack Mockup by Ethan Batin*
@@ -124,3 +127,4 @@ npm run seed
 ```
 npm run dev
 ```
+
