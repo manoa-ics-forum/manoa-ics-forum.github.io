@@ -136,5 +136,25 @@ npm run dev
 ```
 
 ## **Community Feedback**
+Community Member #1: Keldon N. 
 
+Feedback:
+
+
+
+Community Member #2: Jalen Y. 
+
+Feedback:
+
+Community Member #3: Justine John C. 
+
+Feedback:
+
+Community Member #4:
+
+Feedback:
+
+Community Member #5: 
+
+Feedback:
 
