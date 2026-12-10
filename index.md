@@ -26,6 +26,7 @@ Manoa Forums is a web application where students at the University of Hawaii at 
 - [Ethan Batin](https://github.com/ethanbatin)
 - [Tyler Gabriel Lasquero](https://github.com/tylergabriellasquero04)
 - [Raphael Rios](https://github.com/raffyrivers)
+- [Skyler Remata](https://github.com/sremata07)
 
 ## **User Guide**
 
@@ -40,20 +41,20 @@ Users can sign in or just view the forums if they want. Viewing forums would NOT
 
 ### **Sign In Page**
 
-Ideally we'd want people to sign in using their UH accounts so that people actually in campus can interact with posts.
+Ideally, we'd want people to sign in using their UH accounts so people on campus can interact with posts.
 
-If not though, we'll pivot and use accounts that are exclusive to the forums page, but for now, the idea is you sign in through UH.
+If not, we'll pivot to accounts exclusive to the forums page, but for now, the idea is that you sign in through UH.
 
 ![Sign In](assets/images/signIn.png)
 *Landing Pack Mockup by Ethan Batin*
 
 ### **Open Forums Page**
 
-This page is dedicated to showing all the posts which are sorted from most liked / most interacted with.
-This page include features to search for posts with keywords.
-Posts show the author, the topic of the post, how much likes a post has, it's title and some of the contents, etc.
+This page is dedicated to showing all the posts which are sorted by most liked / most interacted with.
+This page includes features to search for posts with keywords.
+Posts show the author, the topic of the post, how many likes a post has, its title and some of the contents, etc.
 This page includes a create post button.
-This example shows posts made by students but the school could also use the forums for announcements and such.
+This example shows posts made by students, but the school could also use the forums for announcements and such.
 A user may vote on a post from this page.
 
 ![Open Forums](assets/images/ForumPage.png)
@@ -128,6 +129,6 @@ npm run seed
 npm run dev
 ```
 
-## **Commuinity Feedback**
+## **Community Feedback**
 
 
