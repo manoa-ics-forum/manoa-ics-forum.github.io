@@ -7,7 +7,13 @@ title: Manoa Forums
 
 ## **Overview**
 
-Manoa Forums is a web application where students at the University of Hawaii at Manoa can connect, share ideas, and discuss academics, campus life, and experiences across Hawaii. The platform is designed to help students ask questions, exchange advice and build a stronger campus community through open discussion.
+Manoa Forums is a web application where students at the University of Hawaii at Manoa can connect, share ideas, and discuss academics, campus life, and experiences across Hawaii. The platform is designed to help students ask questions, exchange advice, and build a stronger campus community through open discussion.
+
+Students often rely on multiple platforms to find information about courses, campus events, academic resources, and student organizations. Manoa Forums addresses this problem by providing a centralized platform where students can ask questions, exchange advice, share resources, and participate in discussions. 
+
+The application allows users to create accounts, publish categorized posts, search for discussions, vote on posts, leave comments and replies, and share image attachments. These features help students communicate and access relevant information more efficiently. 
+
+Our goal is to create an accessible and welcoming online environment that encourages collaboration, strengthens communication, and builds a stronger UH Mānoa community. 
 
 ### **Project Links**
 
@@ -52,7 +58,7 @@ If not, we'll pivot to accounts exclusive to the forums page, but for now, the i
 
 This page is dedicated to showing all the posts which are sorted by most liked / most interacted with.
 This page includes features to search for posts with keywords.
-Posts show the author, the topic of the post, how many likes a post has, its title and some of the contents, etc.
+Posts show the author, the topic of the post, how many likes a post has, its title, and some of the content, etc.
 This page includes a create post button.
 This example shows posts made by students, but the school could also use the forums for announcements and such.
 A user may vote on a post from this page.
