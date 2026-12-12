@@ -46,6 +46,12 @@ Users can sign in or just view the forums if they want. Viewing forums would NOT
 ![Landing Page](assets/images/landingPage.png)
 *Landing Pack Mockup by Ethan Batin*
 
+### **Create Account Page**
+
+Standard account creation form. Users may choose a username and password. Users should use their UH emails.
+
+![Signup](./assets/images/signUp.png)
+
 ### **Sign In Page**
 
 Ideally, we'd want people to sign in using their UH accounts so people on campus can interact with posts.
@@ -182,8 +188,11 @@ Feedback:  "Very nice, accessible, and engaging layout. Easy to navigate and wor
 **Community Member #5**: 
 
 Feedback: "I like the UI"
+
 <hr/>
 <div align="center">
   <h3>Ratings</h3> 
   <img src="./assets/images/feedback-chart.png" alt="feedback chart" width=800/>
 </div>
+
+So far all comments on the UH forum were positive with some helpful feedback on the UI.
