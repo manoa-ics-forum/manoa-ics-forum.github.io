@@ -27,7 +27,7 @@ Our goal is to create an accessible and welcoming online environment that encour
 - [M3 Project Page](https://github.com/orgs/manoa-ics-forum/projects/5)
 
 ### **Deployment**
-- [Vercel Link](https://manoa-forums-r1hv.vercel.app/)
+- [Vercel Link](https://manoa-forums.vercel.app/)
 
 ### **The Team**
 - [Ethan Batin](https://github.com/ethanbatin)
